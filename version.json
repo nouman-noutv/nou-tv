@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "notes": "Nächste Folge automatisch, Trailer, Kategorien ordnen, automatische Aktualisierung, Schlaf-Timer und Updates direkt in der App.",
+  "versionCode": 6,
+  "versionName": "0.5.1",
+  "notes": "Neu: Schauspieler mit Fotos in der Film- und Serienansicht.",
   "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/main/NouTV.apk"
 }
