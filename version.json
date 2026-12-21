@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.1",
-  "notes": "Neu: Schauspieler mit Fotos in der Film- und Serienansicht.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/main/NouTV.apk"
+  "versionCode": 7,
+  "versionName": "0.5.2",
+  "notes": "Neu: Schauspieler mit Fotos in der Film- und Serienansicht. Updates werden jetzt sofort erkannt.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/901f68a9f21676bfe08cd7d97b22bfd2d51d7f30/NouTV.apk"
 }
