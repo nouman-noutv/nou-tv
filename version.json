@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.8.4",
-  "notes": "Schneller: Suche, Top 10 und Statistik rechnen deutlich weniger, die Top-10-Zahlen werden direkt von der Grafikkarte gezeichnet – flüssigeres Scrollen.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9cf577f30b37299164e7e06e12260221fd825877/NouTV.apk"
+  "versionCode": 27,
+  "versionName": "0.9.0",
+  "notes": "Neu: Profile! Jeder hat eigene Favoriten, eigenes Weiterschauen und eine eigene Statistik – die Playlist teilen sich alle. Mit Kinderprofil und Kinder-PIN.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/aac1a798a385653493ee9000932a59812d09b571/NouTV.apk"
 }
