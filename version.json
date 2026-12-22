@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.9.0",
-  "notes": "Neu: Profile! Jeder hat eigene Favoriten, eigenes Weiterschauen und eine eigene Statistik – die Playlist teilen sich alle. Mit Kinderprofil und Kinder-PIN.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/aac1a798a385653493ee9000932a59812d09b571/NouTV.apk"
+  "versionCode": 28,
+  "versionName": "0.9.1",
+  "notes": "Profilauswahl mit Animation: Das gewählte Profil wird groß, ein türkiser Ring breitet sich aus, dann geht es weich in die App.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/2598bcad7cc1e9a6c466c49181930996fdf61bc7/NouTV.apk"
 }
