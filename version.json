@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.3",
-  "notes": "Die Steuerung in der oberen Leiste reagiert jetzt sofort und verschluckt keine Tastendrücke mehr.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/80e785019527caec83033fe466ad9f09ecfb86c0/NouTV.apk"
+  "versionCode": 9,
+  "versionName": "0.5.4",
+  "notes": "Neue Leiste im Apple-TV-Stil: mittig, helle Auswahl, Suche ganz rechts. Steuerung reagiert sofort.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/69df3a88dc31adf5079b90a575459220b5d880d4/NouTV.apk"
 }
