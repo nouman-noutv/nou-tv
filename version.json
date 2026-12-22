@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.7.1",
-  "notes": "Überarbeitetes Logo: das Zeichen steht jetzt groß im Mittelpunkt – im Fire-TV-Menü, als App-Symbol und im Intro.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/d197ba4c558b692f501a030c62868f37a966c20d/NouTV.apk"
+  "versionCode": 17,
+  "versionName": "0.7.2",
+  "notes": "Flüssiger auf dem Fire TV: Hintergründe werden nur noch einmal berechnet, die Live-Vorschau braucht weniger Leistung.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9bdbcbb892a9b07304f01d13a061f78ba5faab92/NouTV.apk"
 }
