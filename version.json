@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.9.2",
-  "notes": "Neues Logo: NOU mit der türkis-violetten TV-Pille – in der Leiste, beim Start (die Pille springt hinein) und als App-Symbol.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/61951dec35558b7a9afbe9079b999580f4f2b88b/NouTV.apk"
+  "versionCode": 30,
+  "versionName": "0.9.3",
+  "notes": "Start-Profil: In der Profilauswahl „Beim Start nicht mehr fragen“ ankreuzen – oder in den Einstellungen unter Profile › Beim Start festlegen. Dann öffnet Nou TV immer gleich dieses Profil.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f5d5b562afc3593063d9b062304e677386cfcdb4/NouTV.apk"
 }
