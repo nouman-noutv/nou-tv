@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.9.5",
-  "notes": "Neues Logo: „nou“ klein im Türkis-Violett-Verlauf – n und u sind dieselbe Form, auf den Kopf gedreht steht wieder nou da. Dazu die weiße TV-Pille und ein neues App-Symbol.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/24de0c44241d88358f276bd00a03cb66a22c1ad8/NouTV.apk"
+  "versionCode": 33,
+  "versionName": "0.9.6",
+  "notes": "Neue Startanimation: nou blendet ein und dreht sich einmal um 180° – danach sieht es wieder genauso aus. Dann geht es weich in die App.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/bfd8e83aef376033a859995ca30d8b3caf6da51a/NouTV.apk"
 }
