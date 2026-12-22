@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.8.0",
-  "notes": "Neu: Top 10 Filme & Serien auf der Startseite. Filme & Serien: Das große Titelbild wechselt jetzt automatisch durch die neuesten Titel – mit weichem Überblenden.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b29ce014e8010db473506e75b93b067a247abd84/NouTV.apk"
+  "versionCode": 23,
+  "versionName": "0.8.1",
+  "notes": "Top 10: große, fette Platzzahlen mit heller Kontur.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1606fc292a635d361346a7094635df8941c27253/NouTV.apk"
 }
