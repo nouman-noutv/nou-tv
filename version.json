@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.1",
-  "notes": "Top 10: große, fette Platzzahlen mit heller Kontur.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1606fc292a635d361346a7094635df8941c27253/NouTV.apk"
+  "versionCode": 24,
+  "versionName": "0.8.2",
+  "notes": "Top 10: Platzzahlen jetzt in dunklem Türkis mit türkiser Kontur.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b5ace803f6d7126756ed7847a18ef832bd396f81/NouTV.apk"
 }
