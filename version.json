@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.9.7",
-  "notes": "Neues App-Symbol auf dem Fire-TV-Startbildschirm: Nou TV bekommt einen neuen Start-Eingang, damit Fire TV das neue nou-Logo anzeigt statt des alten.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/ac2ed4ca54f775b65cb8608033dab6b168d85eb2/NouTV.apk"
+  "versionCode": 35,
+  "versionName": "0.9.8",
+  "notes": "Einstellungen: einheitliche Abstände – unter „Playlist hinzufügen“ und über „Nach Updates suchen“ ist jetzt Luft.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b9e51dcdebafeef8db476e9c2ac61cf3f6eccb99/NouTV.apk"
 }
