@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "0.9.9",
-  "notes": "Filme & Serien: Die große Vorschau oben bleibt jetzt immer frei – gescrollt wird nur das Raster darunter.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8c647f36bd103c8824ada62c44c373e221bca8b6/NouTV.apk"
+  "versionCode": 37,
+  "versionName": "0.9.10",
+  "notes": "Top 10 nach Kategorie: auf der Startseite wählbar, in Filme & Serien passend zur gewählten Kategorie. Poster werden jetzt vollständig im Hochformat gezeigt – nichts mehr abgeschnitten.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b19a5e4971457f803436f630ec66abb9c2b86185/NouTV.apk"
 }
