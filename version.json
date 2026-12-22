@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.9.3",
-  "notes": "Start-Profil: In der Profilauswahl „Beim Start nicht mehr fragen“ ankreuzen – oder in den Einstellungen unter Profile › Beim Start festlegen. Dann öffnet Nou TV immer gleich dieses Profil.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f5d5b562afc3593063d9b062304e677386cfcdb4/NouTV.apk"
+  "versionCode": 31,
+  "versionName": "0.9.4",
+  "notes": "Serien: Folgen zeigen jetzt – wenn der Anbieter sie liefert – eine Beschreibung, ein Standbild und die Laufzeit, dazu den Fortschritt direkt im Bild.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/6fa968a2a637b90450b3b6deee79cfca9a7ad25a/NouTV.apk"
 }
