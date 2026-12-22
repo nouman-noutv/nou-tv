@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "0.9.8",
-  "notes": "Einstellungen: einheitliche Abstände – unter „Playlist hinzufügen“ und über „Nach Updates suchen“ ist jetzt Luft.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b9e51dcdebafeef8db476e9c2ac61cf3f6eccb99/NouTV.apk"
+  "versionCode": 36,
+  "versionName": "0.9.9",
+  "notes": "Filme & Serien: Die große Vorschau oben bleibt jetzt immer frei – gescrollt wird nur das Raster darunter.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8c647f36bd103c8824ada62c44c373e221bca8b6/NouTV.apk"
 }
