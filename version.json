@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.6.3",
-  "notes": "Die obere Leiste bleibt beim Seitenwechsel ruhig stehen – kein kurzes Aufblitzen mehr.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/566122438e8277665b836397f03ccd8b7b6af4b8/NouTV.apk"
+  "versionCode": 15,
+  "versionName": "0.7.0",
+  "notes": "Neues Logo: die türkise Pille – im Fire-TV-Menü, als App-Symbol, im Intro und im Story-Bild.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/55cb5d6754a3d80be05f83e06414b3c16ed39b6a/NouTV.apk"
 }
