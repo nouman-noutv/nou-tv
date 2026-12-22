@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.9.4",
-  "notes": "Serien: Folgen zeigen jetzt – wenn der Anbieter sie liefert – eine Beschreibung, ein Standbild und die Laufzeit, dazu den Fortschritt direkt im Bild.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/6fa968a2a637b90450b3b6deee79cfca9a7ad25a/NouTV.apk"
+  "versionCode": 32,
+  "versionName": "0.9.5",
+  "notes": "Neues Logo: „nou“ klein im Türkis-Violett-Verlauf – n und u sind dieselbe Form, auf den Kopf gedreht steht wieder nou da. Dazu die weiße TV-Pille und ein neues App-Symbol.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/24de0c44241d88358f276bd00a03cb66a22c1ad8/NouTV.apk"
 }
