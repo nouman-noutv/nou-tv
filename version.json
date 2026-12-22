@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.7.6",
-  "notes": "Schlankere obere Leiste: kleiner und minimalistischer, die Auswahl wird nur noch ganz leicht größer.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/a72bc81c5b49013cd995eea2e823d892c70264c3/NouTV.apk"
+  "versionCode": 22,
+  "versionName": "0.8.0",
+  "notes": "Neu: Top 10 Filme & Serien auf der Startseite. Filme & Serien: Das große Titelbild wechselt jetzt automatisch durch die neuesten Titel – mit weichem Überblenden.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b29ce014e8010db473506e75b93b067a247abd84/NouTV.apk"
 }
