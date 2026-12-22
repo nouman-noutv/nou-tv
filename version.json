@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.9.1",
-  "notes": "Profilauswahl mit Animation: Das gewählte Profil wird groß, ein türkiser Ring breitet sich aus, dann geht es weich in die App.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/2598bcad7cc1e9a6c466c49181930996fdf61bc7/NouTV.apk"
+  "versionCode": 29,
+  "versionName": "0.9.2",
+  "notes": "Neues Logo: NOU mit der türkis-violetten TV-Pille – in der Leiste, beim Start (die Pille springt hinein) und als App-Symbol.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/61951dec35558b7a9afbe9079b999580f4f2b88b/NouTV.apk"
 }
