@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.8.3",
-  "notes": "Top 10 jetzt auch ganz oben bei Filme und Serien. Runde, extra fette Platzzahlen wie auf dem iPad.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/13b9cf6d7c98cc867732bf7f9d467e072401eff4/NouTV.apk"
+  "versionCode": 26,
+  "versionName": "0.8.4",
+  "notes": "Schneller: Suche, Top 10 und Statistik rechnen deutlich weniger, die Top-10-Zahlen werden direkt von der Grafikkarte gezeichnet – flüssigeres Scrollen.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9cf577f30b37299164e7e06e12260221fd825877/NouTV.apk"
 }
