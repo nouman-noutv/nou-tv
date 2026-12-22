@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.7.2",
-  "notes": "Flüssiger auf dem Fire TV: Hintergründe werden nur noch einmal berechnet, die Live-Vorschau braucht weniger Leistung.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9bdbcbb892a9b07304f01d13a061f78ba5faab92/NouTV.apk"
+  "versionCode": 18,
+  "versionName": "0.7.3",
+  "notes": "Die obere Leiste ist jetzt durchsichtig wie bei Apple TV+, und die ausgewählte Schrift wächst mit der Pille mit.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/64426793851aa59084c6e4f8e017483863371b69/NouTV.apk"
 }
