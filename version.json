@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.7.0",
-  "notes": "Neues Logo: die türkise Pille – im Fire-TV-Menü, als App-Symbol, im Intro und im Story-Bild.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/55cb5d6754a3d80be05f83e06414b3c16ed39b6a/NouTV.apk"
+  "versionCode": 16,
+  "versionName": "0.7.1",
+  "notes": "Überarbeitetes Logo: das Zeichen steht jetzt groß im Mittelpunkt – im Fire-TV-Menü, als App-Symbol und im Intro.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/d197ba4c558b692f501a030c62868f37a966c20d/NouTV.apk"
 }
