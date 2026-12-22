@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.5.5",
-  "notes": "Leiste im Apple-TV-Stil mit türkiser Auswahl, die beim Auswählen größer wird. Aktualisieren und Einstellungen im gleichen Design.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/ac6f36d2d2871ccc25a4de1fd54d9abd4a9988d9/NouTV.apk"
+  "versionCode": 11,
+  "versionName": "0.6.0",
+  "notes": "Neu: Deine Statistik unter Einstellungen – wie lange, was und wann du schaust, deine Lieblingsgenres und dein Fernseh-Typ. Die Auswahl oben ist jetzt größer als die Leiste.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8c3b9ac50c068122ff5bb53693e7dd80436deea5/NouTV.apk"
 }
