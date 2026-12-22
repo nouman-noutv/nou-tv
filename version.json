@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.6.0",
-  "notes": "Neu: Deine Statistik unter Einstellungen – wie lange, was und wann du schaust, deine Lieblingsgenres und dein Fernseh-Typ. Die Auswahl oben ist jetzt größer als die Leiste.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8c3b9ac50c068122ff5bb53693e7dd80436deea5/NouTV.apk"
+  "versionCode": 12,
+  "versionName": "0.6.1",
+  "notes": "Neu: Statistik per QR-Code teilen – mit dem Handy scannen und ein Story-Bild speichern oder teilen.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1896ca438c09a76512754eefadf8f54416c6223b/NouTV.apk"
 }
