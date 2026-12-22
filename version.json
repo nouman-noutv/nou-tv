@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "0.9.10",
-  "notes": "Top 10 nach Kategorie: auf der Startseite wählbar, in Filme & Serien passend zur gewählten Kategorie. Poster werden jetzt vollständig im Hochformat gezeigt – nichts mehr abgeschnitten.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b19a5e4971457f803436f630ec66abb9c2b86185/NouTV.apk"
+  "versionCode": 38,
+  "versionName": "0.9.11",
+  "notes": "Filme & Serien: In der großen Vorschau steht jetzt klein die Auflösung – 4K, Full HD, HD oder SD.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/126c25c7a6e86403bd7da94fc998d01f75bf3de9/NouTV.apk"
 }
