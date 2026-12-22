@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.6.1",
-  "notes": "Neu: Statistik per QR-Code teilen – mit dem Handy scannen und ein Story-Bild speichern oder teilen.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1896ca438c09a76512754eefadf8f54416c6223b/NouTV.apk"
+  "versionCode": 13,
+  "versionName": "0.6.2",
+  "notes": "Die Auswahl bleibt beim Öffnen einer Seite oben in der Leiste. Kategorie-Auswahl leichter erreichbar.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/82f8773bfe117eb20fe48c38df5133f8cd40a87a/NouTV.apk"
 }
