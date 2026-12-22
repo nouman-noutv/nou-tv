@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.4",
-  "notes": "Neue Leiste im Apple-TV-Stil: mittig, helle Auswahl, Suche ganz rechts. Steuerung reagiert sofort.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/69df3a88dc31adf5079b90a575459220b5d880d4/NouTV.apk"
+  "versionCode": 10,
+  "versionName": "0.5.5",
+  "notes": "Leiste im Apple-TV-Stil mit türkiser Auswahl, die beim Auswählen größer wird. Aktualisieren und Einstellungen im gleichen Design.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/ac6f36d2d2871ccc25a4de1fd54d9abd4a9988d9/NouTV.apk"
 }
