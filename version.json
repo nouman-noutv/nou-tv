@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.7.3",
-  "notes": "Die obere Leiste ist jetzt durchsichtig wie bei Apple TV+, und die ausgewählte Schrift wächst mit der Pille mit.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/64426793851aa59084c6e4f8e017483863371b69/NouTV.apk"
+  "versionCode": 19,
+  "versionName": "0.7.4",
+  "notes": "Obere Leiste: oben durchsichtig, beim Scrollen läuft der Inhalt weich abgedunkelt darunter durch – nichts überlagert sich mehr.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/3ea5da748385d8eced275eee77b6c2225fec06b7/NouTV.apk"
 }
