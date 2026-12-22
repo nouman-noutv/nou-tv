@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.9.12",
-  "notes": "Flüssigerer Wechsel in der Leiste: Die alte Seite blendet kurz aus, die neue gleitet weich ein – kein Ruckeln mehr beim Umschalten.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8620faa40c2f4319d6be6bfc713d880433d1d835/NouTV.apk"
+  "versionCode": 40,
+  "versionName": "0.9.13",
+  "notes": "Behoben: Nach dem Wechsel in der Leiste musste man ein zweites Mal OK drücken – jetzt lädt die Seite sofort. Die Vorschau bei Filmen & Serien zeigt gleich den ersten Titel.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8b71016019c3099e9fc2e5067ebcf429db0d374a/NouTV.apk"
 }
