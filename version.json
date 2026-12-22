@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.2",
-  "notes": "Neu: Schauspieler mit Fotos in der Film- und Serienansicht. Updates werden jetzt sofort erkannt.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1ffccc182215338b223d2d08f41feb48da5d9722/NouTV.apk"
+  "versionCode": 8,
+  "versionName": "0.5.3",
+  "notes": "Die Steuerung in der oberen Leiste reagiert jetzt sofort und verschluckt keine Tastendrücke mehr.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/80e785019527caec83033fe466ad9f09ecfb86c0/NouTV.apk"
 }
