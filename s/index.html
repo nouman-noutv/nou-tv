@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c10">
+<title>Mein Nou TV Rückblick</title>
+<style>
+  @font-face { font-family: "InterNou"; font-weight: 400; src: url("https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "InterNou"; font-weight: 600; src: url("https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-600-normal.woff2") format("woff2"); }
+  @font-face { font-family: "InterNou"; font-weight: 800; src: url("https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-800-normal.woff2") format("woff2"); }
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #0b0c10; color: #f5f5f7;
+         font-family: "InterNou", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         display: flex; flex-direction: column; align-items: center; padding: 20px 16px 32px; }
+  .wrap { width: 100%; max-width: 420px; }
+  img { width: 100%; border-radius: 22px; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+  .btns { display: flex; gap: 10px; margin-top: 16px; }
+  button, a.btn { flex: 1; height: 50px; border-radius: 25px; border: 0; font: 600 16px/50px inherit; font-family: inherit;
+         text-align: center; text-decoration: none; cursor: pointer; }
+  .primary { background: #8bd5c5; color: #0e1013; }
+  .ghost { background: rgba(255,255,255,.12); color: #f5f5f7; }
+  p.hint { color: #8e95a3; font-size: 13px; line-height: 1.45; text-align: center; margin: 14px 6px 0; }
+  .empty { text-align: center; margin-top: 30vh; color: #c5c6cb; }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+(function () {
+  var W = 1080, H = 1920, MINT = "#8bd5c5";
+  var TYPES = {
+    "Frischling": ["🌱", "Gerade erst angefangen."],
+    "Nachteule": ["🦉", "Am liebsten schaue ich, wenn alle schlafen."],
+    "Frühaufsteher": ["☀️", "Mein Tag beginnt mit dem Fernseher."],
+    "Serienjunkie": ["🍿", "Nur noch eine Folge … oder zwei … oder fünf."],
+    "Cineast": ["🎬", "Großes Kino – am liebsten am Stück."],
+    "Zapper": ["📺", "Kein Sender ist vor mir sicher."],
+    "Live-Fan": ["📡", "Am liebsten live dabei."],
+    "Allrounder": ["✨", "Live-TV, Filme, Serien – ich mag alles."]
+  };
+  var DAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
+  var MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  var app = document.getElementById("app");
+
+  // Die Daten stehen nur hinter dem # in der Adresse – dieser Teil wird nie an einen Server geschickt.
+  function decode() {
+    try {
+      var s = location.hash.replace(/^#/, "").replace(/-/g, "+").replace(/_/g, "/");
+      while (s.length % 4) s += "=";
+      var bin = atob(s), bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return JSON.parse(new TextDecoder().decode(bytes));
+    } catch (e) { return null; }
+  }
+  function hrs(min) {
+    min = min || 0;
+    if (min < 60) return min + " Min.";
+    var h = min / 60;
+    return (h >= 100 ? Math.round(h) : (Math.round(h * 10) / 10).toString().replace(".", ",")) + " Std.";
+  }
+  function bigNum(min) {
+    min = min || 0;
+    if (min < 60) return [String(min), "Minuten"];
+    var h = min / 60;
+    return [h >= 100 ? String(Math.round(h)) : (Math.round(h * 10) / 10).toString().replace(".", ","), "Stunden"];
+  }
+  function rr(c, x, y, w, h, r) {
+    c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+    c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+  }
+  function fit(c, text, max) {
+    if (c.measureText(text).width <= max) return text;
+    while (text.length > 1 && c.measureText(text + "…").width > max) text = text.slice(0, -1);
+    return text + "…";
+  }
+  function glow(c, x, y, r, col) {
+    var g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, col); g.addColorStop(1, "rgba(0,0,0,0)");
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+  }
+  var F = '"InterNou", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+  function font(c, w, px) { c.font = w + " " + px + "px " + F; }
+
+  function draw(d) {
+    var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    var c = cv.getContext("2d");
+    c.fillStyle = "#0b0c10"; c.fillRect(0, 0, W, H);
+    glow(c, 900, 260, 760, "rgba(139,213,197,0.30)");
+    glow(c, 120, 1180, 820, "rgba(107,91,213,0.26)");
+    glow(c, 980, 1820, 600, "rgba(139,213,197,0.12)");
+    var L = 84, R = W - 84, y;
+
+    // Logo
+    c.textBaseline = "alphabetic"; c.fillStyle = "#f5f5f7";
+    font(c, 800, 54); c.fillText("NOU", L, 150);
+    var nw = c.measureText("NOU ").width;
+    font(c, 400, 54); c.fillStyle = "#d5d7dd"; c.fillText("TV", L + nw, 150);
+    font(c, 600, 26); c.fillStyle = MINT; c.textAlign = "right";
+    c.fillText("MEIN RÜCKBLICK", R, 146); c.textAlign = "left";
+
+    // Name + große Zahl
+    y = 330;
+    font(c, 600, 40); c.fillStyle = "#c5c6cb";
+    c.fillText(fit(c, (d.n ? d.n + " hat" : "Ich habe"), R - L), L, y);
+    var bn = bigNum(d.t);
+    font(c, 800, 250); c.fillStyle = MINT; c.fillText(bn[0], L - 8, y + 240);
+    var bw = c.measureText(bn[0]).width;
+    font(c, 800, 64); c.fillStyle = "#f5f5f7"; c.fillText(bn[1], L + bw + 18, y + 240);
+    font(c, 600, 44); c.fillText("Nou TV geschaut", L, y + 320);
+    var since = "";
+    if (d.f) { var p = d.f.split("-"); since = "seit " + (+p[2]) + ". " + MONTHS[(+p[1]) - 1] + " " + p[0]; }
+    font(c, 400, 30); c.fillStyle = "#8e95a3";
+    c.fillText([since, d.a ? "an " + d.a + (d.a == 1 ? " Tag" : " Tagen") : ""].filter(Boolean).join("  ·  "), L, y + 378);
+
+    // Typ-Karte
+    y = 790;
+    var ty = TYPES[d.y] || TYPES["Allrounder"];
+    var cg = c.createLinearGradient(L, 0, R, 0);
+    cg.addColorStop(0, "rgba(139,213,197,0.30)"); cg.addColorStop(0.6, "rgba(107,91,213,0.18)"); cg.addColorStop(1, "rgba(255,255,255,0.06)");
+    rr(c, L, y, R - L, 230, 44); c.fillStyle = cg; c.fill();
+    c.lineWidth = 2; c.strokeStyle = "rgba(139,213,197,0.55)"; c.stroke();
+    font(c, 400, 110); c.fillText(ty[0], L + 40, y + 155);
+    font(c, 800, 24); c.fillStyle = MINT; c.fillText("MEIN TYP", L + 210, y + 78);
+    font(c, 800, 62); c.fillStyle = "#f5f5f7"; c.fillText(fit(c, d.y || "Allrounder", R - L - 250), L + 210, y + 145);
+    font(c, 400, 30); c.fillStyle = "#c5c6cb"; c.fillText(fit(c, ty[1], R - L - 250), L + 210, y + 192);
+
+    // Kacheln
+    y = 1060;
+    var tiles = [[hrs(d.l), "Live-TV"], [hrs(d.m), "Filme"], [hrs(d.s), "Serien"]];
+    var gap = 24, tw = (R - L - gap * 2) / 3;
+    tiles.forEach(function (t, i) {
+      var x = L + i * (tw + gap);
+      rr(c, x, y, tw, 160, 32); c.fillStyle = "rgba(255,255,255,0.07)"; c.fill();
+      c.lineWidth = 1.5; c.strokeStyle = "rgba(255,255,255,0.12)"; c.stroke();
+      font(c, 800, 48); c.fillStyle = "#f5f5f7"; c.fillText(fit(c, t[0], tw - 50), x + 28, y + 80);
+      font(c, 400, 28); c.fillStyle = "#8e95a3"; c.fillText(t[1], x + 28, y + 125);
+    });
+
+    // Listen
+    function list(title, items, x, yy, w) {
+      font(c, 800, 34); c.fillStyle = "#f5f5f7"; c.fillText(title, x, yy);
+      (items || []).slice(0, 3).forEach(function (it, i) {
+        var ly = yy + 64 + i * 58;
+        font(c, 800, 32); c.fillStyle = i === 0 ? MINT : "#6f7584"; c.fillText(String(i + 1), x, ly);
+        font(c, i === 0 ? 600 : 400, 32); c.fillStyle = i === 0 ? "#f5f5f7" : "#c5c6cb";
+        c.fillText(fit(c, it, w - 50), x + 46, ly);
+      });
+      if (!items || !items.length) { font(c, 400, 30); c.fillStyle = "#6f7584"; c.fillText("–", x, yy + 64); }
+    }
+    y = 1320;
+    var half = (R - L - 40) / 2;
+    list("Top-Titel", d.x, L, y, half);
+    list("Top-Genres", d.g, L + half + 40, y, half);
+
+    // Fakten
+    y = 1620;
+    var facts = [];
+    if (d.h != null) facts.push(["Lieblingszeit", d.h + " Uhr"]);
+    if (d.w != null) facts.push(["Fernsehtag", DAYS[d.w] || ""]);
+    if (d.c && d.c.length) facts.push(["Lieblingssender", d.c[0]]);
+    else if (d.k) facts.push(["Am Stück", d.k + (d.k == 1 ? " Tag" : " Tage")]);
+    var fw = (R - L - gap * (facts.length - 1)) / Math.max(1, facts.length);
+    facts.forEach(function (f, i) {
+      var x = L + i * (fw + gap);
+      font(c, 400, 26); c.fillStyle = "#8e95a3"; c.fillText(f[0], x, y);
+      font(c, 800, 38); c.fillStyle = "#f5f5f7"; c.fillText(fit(c, f[1], fw - 10), x, y + 52);
+    });
+
+    // Fuß
+    c.fillStyle = "rgba(255,255,255,0.10)"; c.fillRect(L, 1760, R - L, 2);
+    font(c, 400, 26); c.fillStyle = "#8e95a3"; c.fillText("Geschaut mit Nou TV auf dem Fire TV", L, 1830);
+    font(c, 800, 26); c.fillStyle = MINT; c.textAlign = "right"; c.fillText("nou tv", R, 1830); c.textAlign = "left";
+    return cv;
+  }
+
+  function show(d) {
+    var cv = draw(d);
+    var img = document.createElement("img");
+    img.alt = "Mein Nou TV Rückblick";
+    img.src = cv.toDataURL("image/png");
+    app.appendChild(img);
+    var btns = document.createElement("div"); btns.className = "btns";
+    var dl = document.createElement("a"); dl.className = "btn ghost"; dl.textContent = "Bild speichern";
+    dl.href = img.src; dl.download = "nou-tv-rueckblick.png";
+    btns.appendChild(dl);
+    if (navigator.canShare) {
+      var sh = document.createElement("button"); sh.className = "primary"; sh.textContent = "Teilen";
+      sh.onclick = function () {
+        cv.toBlob(function (b) {
+          var file = new File([b], "nou-tv-rueckblick.png", { type: "image/png" });
+          if (navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: "Mein Nou TV Rückblick" }).catch(function () {});
+          else dl.click();
+        }, "image/png");
+      };
+      btns.appendChild(sh);
+    }
+    app.appendChild(btns);
+    var p = document.createElement("p"); p.className = "hint";
+    p.textContent = "Tipp: Lange auf das Bild drücken, um es in deinen Fotos zu sichern. Deine Daten stehen nur in diesem Link und werden nirgends gespeichert.";
+    app.appendChild(p);
+  }
+
+  var d = decode();
+  if (!d) { app.innerHTML = '<div class="empty">Kein Rückblick gefunden.<br>Öffne „Deine Statistik“ in Nou TV und scanne den QR-Code.</div>'; return; }
+  var ready = document.fonts && document.fonts.load ? Promise.all([
+    document.fonts.load('800 40px "InterNou"'), document.fonts.load('600 40px "InterNou"'), document.fonts.load('400 40px "InterNou"')
+  ]).catch(function () {}) : Promise.resolve();
+  Promise.race([ready, new Promise(function (r) { setTimeout(r, 2500); })]).then(function () { show(d); });
+})();
+</script>
+</body>
+</html>
