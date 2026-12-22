@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.7.4",
-  "notes": "Obere Leiste: oben durchsichtig, beim Scrollen läuft der Inhalt weich abgedunkelt darunter durch – nichts überlagert sich mehr.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/3ea5da748385d8eced275eee77b6c2225fec06b7/NouTV.apk"
+  "versionCode": 20,
+  "versionName": "0.7.5",
+  "notes": "Filme & Serien: Das große Titelbild reicht jetzt randlos bis ganz nach oben hinter Leiste und Sortierung – nichts wird mehr abgeschnitten.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/c1eb8c8dccb97b3f1ba8b39719c199b45a8fb3af/NouTV.apk"
 }
