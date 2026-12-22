@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.7.5",
-  "notes": "Filme & Serien: Das große Titelbild reicht jetzt randlos bis ganz nach oben hinter Leiste und Sortierung – nichts wird mehr abgeschnitten.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/c1eb8c8dccb97b3f1ba8b39719c199b45a8fb3af/NouTV.apk"
+  "versionCode": 21,
+  "versionName": "0.7.6",
+  "notes": "Schlankere obere Leiste: kleiner und minimalistischer, die Auswahl wird nur noch ganz leicht größer.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/a72bc81c5b49013cd995eea2e823d892c70264c3/NouTV.apk"
 }
