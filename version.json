@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.9.15",
-  "notes": "Behoben: Beim Wechsel auf „Start“ sprang die Auswahl von der Leiste nach unten – jetzt bleibt sie oben, wie bei den anderen Seiten.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/7c477c53379e0b2cc820776d0b42cf2067bb672f/NouTV.apk"
+  "versionCode": 43,
+  "versionName": "0.10.0",
+  "notes": "Neu: Programmübersicht als Raster im Live-TV · „Als Nächstes“ mit der nächsten Folge deiner Serien · Serien ohne Bewertungen zeigen „Neu hinzugefügt“ · Seitenwechsel jetzt sofort · nou-Logo dreht sich beim Profilwechsel · Poster blenden weich ein · App kleiner.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/e139abea0f8b0c00ea2bbe17936962a79ee9815a/NouTV.apk"
 }
