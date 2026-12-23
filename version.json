@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "0.10.2",
-  "notes": "Leiste bleibt beim schnellen Durchschalten stabil · Vorschau zeigt lange Titel und die Auflösung vollständig · neue Bildschirmschoner (nou-Logo, Uhr steht still, Aurora, Filmwand)",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/0e14f5dc9e7eb576af968f443296d271467af3b4/NouTV.apk"
+  "versionCode": 46,
+  "versionName": "0.10.3",
+  "notes": "Serien: In den Folgen klappt der Kopf weg – die Folgenliste hat den ganzen Platz · Leiste stabil beim schnellen Durchschalten · neue Bildschirmschoner",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/c2d1774f1c539ca413afdfb0e9eaa1d1bdd4915e/NouTV.apk"
 }
