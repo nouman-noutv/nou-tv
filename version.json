@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "0.10.0",
-  "notes": "Neu: Programmübersicht als Raster im Live-TV · „Als Nächstes“ mit der nächsten Folge deiner Serien · Serien ohne Bewertungen zeigen „Neu hinzugefügt“ · Seitenwechsel jetzt sofort · nou-Logo dreht sich beim Profilwechsel · Poster blenden weich ein · App kleiner.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/e139abea0f8b0c00ea2bbe17936962a79ee9815a/NouTV.apk"
+  "versionCode": 44,
+  "versionName": "0.10.1",
+  "notes": "Zurück springt erst hoch in die Leiste · Auflösung in der Vorschau auch ohne Angaben des Anbieters",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/0de1d65ecba9605aa848e159d86f799ff65c8b6a/NouTV.apk"
 }
