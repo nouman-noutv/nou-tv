@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.10.3",
-  "notes": "Serien: In den Folgen klappt der Kopf weg – die Folgenliste hat den ganzen Platz · Leiste stabil beim schnellen Durchschalten · neue Bildschirmschoner",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/c2d1774f1c539ca413afdfb0e9eaa1d1bdd4915e/NouTV.apk"
+  "versionCode": 47,
+  "versionName": "0.10.4",
+  "notes": "Trailer jetzt auch bei Filmen (fehlt er beim Anbieter, sucht die App selbst einen) · Bewertungen schlicht im Apple-Stil · Serien: Folgenliste bekommt den ganzen Platz",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/19361c6e141533bca6d35dbd22c7fa69abc64409/NouTV.apk"
 }
