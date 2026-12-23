@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "0.10.4",
-  "notes": "Trailer jetzt auch bei Filmen (fehlt er beim Anbieter, sucht die App selbst einen) · Bewertungen schlicht im Apple-Stil · Serien: Folgenliste bekommt den ganzen Platz",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/19361c6e141533bca6d35dbd22c7fa69abc64409/NouTV.apk"
+  "versionCode": 48,
+  "versionName": "0.10.5",
+  "notes": "Auflösung jetzt auch in der Film- und Serienansicht – 4K in Gold · Trailer bei allen Titeln · Bewertungen schlicht im Apple-Stil",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/5da16bc39bf60b4bb2aa3574fa7aed68dcd173a1/NouTV.apk"
 }
