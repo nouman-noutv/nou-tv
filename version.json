@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "0.10.6",
-  "notes": "Kategorie- und Sortier-Auswahl jetzt durchscheinend wie Milchglas · Auflösung in der Film- und Serienansicht (4K in Gold)",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/4c81f38867ebc4d83087e0d85c11b903bff4c13a/NouTV.apk"
+  "versionCode": 50,
+  "versionName": "0.10.7",
+  "notes": "Kategorie- und Sortier-Auswahl: dichteres Milchglas, Schrift wieder gut lesbar · Auflösung in der Film- und Serienansicht (4K in Gold)",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/5afbbf1520f8115362996fdc5c60d5cea8549832/NouTV.apk"
 }
