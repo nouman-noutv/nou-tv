@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.10.7",
-  "notes": "Kategorie- und Sortier-Auswahl: dichteres Milchglas, Schrift wieder gut lesbar · Auflösung in der Film- und Serienansicht (4K in Gold)",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/5afbbf1520f8115362996fdc5c60d5cea8549832/NouTV.apk"
+  "versionCode": 51,
+  "versionName": "0.10.8",
+  "notes": "Bildschirmschoner: Uhrzeit beim nou-Logo · neuer Schoner „Wanderndes Logo“ – zieht kreuz und quer und wechselt am Rand die Farbe",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/fa6f3467d400bceb309b09cd50249396773ab3eb/NouTV.apk"
 }
