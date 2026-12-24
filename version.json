@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "0.10.8",
-  "notes": "Bildschirmschoner: Uhrzeit beim nou-Logo · neuer Schoner „Wanderndes Logo“ – zieht kreuz und quer und wechselt am Rand die Farbe",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/fa6f3467d400bceb309b09cd50249396773ab3eb/NouTV.apk"
+  "versionCode": 52,
+  "versionName": "0.11.0",
+  "notes": "VLC als Ersatz-Player: spielt automatisch ab, was der normale Player nicht kann (auch im Player-Menü wählbar) · TMDB: deutsche Beschreibungen, Hintergrundbilder, Besetzung, Trailer und Folgentexte mit eigenem Schlüssel",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1e2c5ef39bab69e319be9d3f80e2811d8434e5c6/NouTV.apk"
 }
