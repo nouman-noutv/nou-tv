@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "0.11.7",
-  "notes": "Leiste: Beim Wechseln zwischen den Seiten blitzt die bisherige Seite nicht mehr kurz weiß auf – nur der Punkt unter der Pille ist hervorgehoben, alle anderen bleiben grau. Dazu das Einfrieren beim Wechsel zu „Filme“ behoben.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/deb98004cbd962859346d5e975b089b20c70a033/NouTV.apk"
+  "versionCode": 60,
+  "versionName": "0.11.8",
+  "notes": "Programmübersicht: Lange Sendungstitel laufen nicht mehr übereinander – sie brechen in zwei Zeilen um (mit deutscher Silbentrennung) und enden sonst mit „…“. Sehr kurze Sendungen zeigen den Titel oben, sobald man sie auswählt.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f765cf8a82ab1537891f7504a48f0ae6b06177cd/NouTV.apk"
 }
