@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "0.11.3",
-  "notes": "Neu: Intro & Rückblick überspringen – bei Serien erscheint unten rechts ein Knopf, OK drücken und weiter geht's. Beim Abspann kommt direkt die nächste Folge. Für Serien ohne Daten lernt die App mit: Spulst du das Intro einmal von Hand vor, merkt sie es sich für die nächsten Folgen. Einstellbar unter Einstellungen → Intro & Rückblick (Knopf / Automatisch / Aus).",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/fe34fea7efd3e16b632987606850588ba8a7bcb1/NouTV.apk"
+  "versionCode": 56,
+  "versionName": "0.11.4",
+  "notes": "Schneller: Video und Bildschirmschoner bekommen die volle Leistung (verdeckte Seiten werden nicht mehr mitgezeichnet). Poster laden schneller und brauchen weniger Speicher, Aurora läuft deutlich leichter, Sortieren und Kategorienwechsel ohne Wartezeit.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b1b9d0019de5513fe4ab0cd827bc9a3da52a11bb/NouTV.apk"
 }
