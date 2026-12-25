@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "0.11.0",
-  "notes": "VLC als Ersatz-Player: spielt automatisch ab, was der normale Player nicht kann (auch im Player-Menü wählbar) · TMDB: deutsche Beschreibungen, Hintergrundbilder, Besetzung, Trailer und Folgentexte mit eigenem Schlüssel",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/1e2c5ef39bab69e319be9d3f80e2811d8434e5c6/NouTV.apk"
+  "versionCode": 54,
+  "versionName": "0.11.2",
+  "notes": "Viel flüssiger: Tasten reagieren ohne Verzögerung, Bildschirmschoner laufen butterweich. Neu: Tonspur-Infos (Dolby Atmos, 5.1, HDR, Sprachen) neben der Auflösung. Top 10 zeigen jetzt die aktuellen Trends der Woche (mit TMDB-Schlüssel). VLC entfernt – die App ist wieder klein (3,7 MB).",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/13c60825acc9e46f875024c402db731f729db41a/NouTV.apk"
 }
