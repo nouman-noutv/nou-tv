@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "0.11.2",
-  "notes": "Viel flüssiger: Tasten reagieren ohne Verzögerung, Bildschirmschoner laufen butterweich. Neu: Tonspur-Infos (Dolby Atmos, 5.1, HDR, Sprachen) neben der Auflösung. Top 10 zeigen jetzt die aktuellen Trends der Woche (mit TMDB-Schlüssel). VLC entfernt – die App ist wieder klein (3,7 MB).",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/13c60825acc9e46f875024c402db731f729db41a/NouTV.apk"
+  "versionCode": 55,
+  "versionName": "0.11.3",
+  "notes": "Neu: Intro & Rückblick überspringen – bei Serien erscheint unten rechts ein Knopf, OK drücken und weiter geht's. Beim Abspann kommt direkt die nächste Folge. Für Serien ohne Daten lernt die App mit: Spulst du das Intro einmal von Hand vor, merkt sie es sich für die nächsten Folgen. Einstellbar unter Einstellungen → Intro & Rückblick (Knopf / Automatisch / Aus).",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/fe34fea7efd3e16b632987606850588ba8a7bcb1/NouTV.apk"
 }
