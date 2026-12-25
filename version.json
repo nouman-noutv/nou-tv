@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "0.11.6",
-  "notes": "Behebt das Einfrieren beim Wechsel zu „Filme“: Der Abgleich der Mediathek mit den TMDB-Trends läuft jetzt im Hintergrund und ist vielfach schneller. Die Top 10 zeigen kurz die Bewertungs-Liste und wechseln dann von selbst zu den aktuellen Trends.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8d0ca1decda83f2624f856259a50f95885e2bc92/NouTV.apk"
+  "versionCode": 59,
+  "versionName": "0.11.7",
+  "notes": "Leiste: Beim Wechseln zwischen den Seiten blitzt die bisherige Seite nicht mehr kurz weiß auf – nur der Punkt unter der Pille ist hervorgehoben, alle anderen bleiben grau. Dazu das Einfrieren beim Wechsel zu „Filme“ behoben.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/deb98004cbd962859346d5e975b089b20c70a033/NouTV.apk"
 }
