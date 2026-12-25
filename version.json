@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "0.11.4",
-  "notes": "Schneller: Video und Bildschirmschoner bekommen die volle Leistung (verdeckte Seiten werden nicht mehr mitgezeichnet). Poster laden schneller und brauchen weniger Speicher, Aurora läuft deutlich leichter, Sortieren und Kategorienwechsel ohne Wartezeit.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/b1b9d0019de5513fe4ab0cd827bc9a3da52a11bb/NouTV.apk"
+  "versionCode": 57,
+  "versionName": "0.11.5",
+  "notes": "Behebt das Hängen aus 0.11.4: Poster überfluten nicht mehr den Grafikspeicher, wartende Bilder verstopfen keine Warteschlangen mehr, und die Intro-Suche bremst nie das Laden der Film-Infos.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/e380602dd37fb7f43dc116ab5d5979c3f38a90dd/NouTV.apk"
 }
