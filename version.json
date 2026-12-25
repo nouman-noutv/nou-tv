@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "0.11.8",
-  "notes": "Programmübersicht: Lange Sendungstitel laufen nicht mehr übereinander – sie brechen in zwei Zeilen um (mit deutscher Silbentrennung) und enden sonst mit „…“. Sehr kurze Sendungen zeigen den Titel oben, sobald man sie auswählt.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f765cf8a82ab1537891f7504a48f0ae6b06177cd/NouTV.apk"
+  "versionCode": 61,
+  "versionName": "0.11.9",
+  "notes": "Programmübersicht: doppelte und überlappende Sendungen aus dem Programmführer werden bereinigt – keine Schrift mehr übereinander. Suche: Treffer in je einer Reihe für Live-TV, Filme und Serien (beste Treffer zuerst), die Kategorie steht klein darunter; ein Sender startet in seiner eigenen Kategorie.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/befed6c516c3358dbb51c0012f67fc7494dad9d7/NouTV.apk"
 }
