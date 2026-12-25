@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "0.11.5",
-  "notes": "Behebt das Hängen aus 0.11.4: Poster überfluten nicht mehr den Grafikspeicher, wartende Bilder verstopfen keine Warteschlangen mehr, und die Intro-Suche bremst nie das Laden der Film-Infos.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/e380602dd37fb7f43dc116ab5d5979c3f38a90dd/NouTV.apk"
+  "versionCode": 58,
+  "versionName": "0.11.6",
+  "notes": "Behebt das Einfrieren beim Wechsel zu „Filme“: Der Abgleich der Mediathek mit den TMDB-Trends läuft jetzt im Hintergrund und ist vielfach schneller. Die Top 10 zeigen kurz die Bewertungs-Liste und wechseln dann von selbst zu den aktuellen Trends.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/8d0ca1decda83f2624f856259a50f95885e2bc92/NouTV.apk"
 }
