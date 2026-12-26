@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "0.11.9",
-  "notes": "Programmübersicht: doppelte und überlappende Sendungen aus dem Programmführer werden bereinigt – keine Schrift mehr übereinander. Suche: Treffer in je einer Reihe für Live-TV, Filme und Serien (beste Treffer zuerst), die Kategorie steht klein darunter; ein Sender startet in seiner eigenen Kategorie.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/befed6c516c3358dbb51c0012f67fc7494dad9d7/NouTV.apk"
+  "versionCode": 62,
+  "versionName": "0.12.0",
+  "notes": "Intro überspringen erscheint nicht mehr ohne Intro (das Fortsetzen wurde fälschlich als Intro gelernt – alte Werte gelöscht). Weiterschauen steht weiter unten auf der Startseite und lässt sich per OK gedrückt halten ausblenden. Bei den Top 10 steht jetzt klein, wonach sortiert ist.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/260b76be4e9d459675fc9cfaac9ab877684e97b0/NouTV.apk"
 }
