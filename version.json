@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "0.12.2",
-  "notes": "Top 10: Sortierung wählbar (Trends der Woche, Neu & gut bewertet, Beste aller Zeiten) statt Kategorie-Filter. Startseite: viele neue Sprüche und statt der Gesamtzahlen steht da, was beim letzten Aktualisieren neu dazukam. Bildschirmschoner „Wanderndes Logo“ dreht sich jetzt frei und bekommt bei jedem Aufprall neuen Drall.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/6586e7ccd5c2ab49523cabfeebbd3e19f70edfff/NouTV.apk"
+  "versionCode": 65,
+  "versionName": "0.12.3",
+  "notes": "Top 10 bei Serien: die drei Sortierungen liefern jetzt wirklich unterschiedliche Listen (fehlt das Erscheinungsjahr, zählt das Hinzufügedatum; „Beste aller Zeiten“ ohne die Neuheiten). Bildschirmschoner: „Wanderndes Logo“ wieder wie früher, dazu neu „Freies Logo“, das sich frei dreht.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9a8c1e0ff721eb56d9f3cda368f9e30b418dc28d/NouTV.apk"
 }
