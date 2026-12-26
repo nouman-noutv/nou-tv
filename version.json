@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "0.12.3",
-  "notes": "Top 10 bei Serien: die drei Sortierungen liefern jetzt wirklich unterschiedliche Listen (fehlt das Erscheinungsjahr, zählt das Hinzufügedatum; „Beste aller Zeiten“ ohne die Neuheiten). Bildschirmschoner: „Wanderndes Logo“ wieder wie früher, dazu neu „Freies Logo“, das sich frei dreht.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/9a8c1e0ff721eb56d9f3cda368f9e30b418dc28d/NouTV.apk"
+  "versionCode": 66,
+  "versionName": "0.13.0",
+  "notes": "Neu: Ablaufdatum der Playlist – bei Xtream-Zugängen automatisch vom Anbieter, bei M3U zum Eintragen (Einstellungen → Playlist → Ablaufdatum). 14 Tage vorher erinnert die Startseite. Und „Neues ansehen“: zeigt alle Filme, Serien und Sender, die beim letzten Aktualisieren dazugekommen sind.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/562dfde4a2e3a0084ba5cc41c4ab9b3e5868c4c3/NouTV.apk"
 }
