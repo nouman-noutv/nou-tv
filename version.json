@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "0.12.0",
-  "notes": "Intro überspringen erscheint nicht mehr ohne Intro (das Fortsetzen wurde fälschlich als Intro gelernt – alte Werte gelöscht). Weiterschauen steht weiter unten auf der Startseite und lässt sich per OK gedrückt halten ausblenden. Bei den Top 10 steht jetzt klein, wonach sortiert ist.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/260b76be4e9d459675fc9cfaac9ab877684e97b0/NouTV.apk"
+  "versionCode": 63,
+  "versionName": "0.12.1",
+  "notes": "Deutlich schneller: Film-Infos, Schauspielerfotos und Auflösungen werden nicht mehr bei jedem Titel in eine riesige Datei geschrieben, sondern gebündelt und in kleinen Dateien gespeichert. Das hat die App mit der Zeit immer zäher gemacht. Beim ersten Start nach dem Update wird einmal aufgeräumt.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/4650c36b7374865284483a985eade8727ae24912/NouTV.apk"
 }
