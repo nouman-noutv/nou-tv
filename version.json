@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "0.13.0",
-  "notes": "Neu: Ablaufdatum der Playlist – bei Xtream-Zugängen automatisch vom Anbieter, bei M3U zum Eintragen (Einstellungen → Playlist → Ablaufdatum). 14 Tage vorher erinnert die Startseite. Und „Neues ansehen“: zeigt alle Filme, Serien und Sender, die beim letzten Aktualisieren dazugekommen sind.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/562dfde4a2e3a0084ba5cc41c4ab9b3e5868c4c3/NouTV.apk"
+  "versionCode": 67,
+  "versionName": "0.13.1",
+  "notes": "Abspielfehler werden jetzt erkannt und erklärt (Server sperrt, Verbindungs-Limit, Titel weg, Format) – mit passenden Neuversuchen statt immer gleich. Leiste: nach oben landet man immer auf der aktuellen Seite. Startseite: nur noch „Neues ansehen“, mit Schildern „Neuer Film“, „Neue Serie“ und neu „Neue Folgen“. Datum in der Willkommensbox mit Abstand. Ablaufdatum kommt nur noch vom Anbieter.",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/cbc5da627d6cb37f26e749da4f748d354b51c16c/NouTV.apk"
 }
