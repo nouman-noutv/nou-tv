@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "0.15.0",
-  "notes": "Neu in 0.15.0:\n• Filme auf Deutsch und Türkisch werden zu einer Karte verknüpft – auch wenn der Titel anders heißt (über die TMDB-Nummer des Anbieters)\n• Sprache steht an der Fassung: „Deutsch · 4K“, „Türkçe · HD“ …\n• Vorausgewählt: türkische Filme auf Türkisch, deutsche und englische Filme auf Deutsch\n• Serien werden weiter nur bei gleichem Namen zusammengefasst",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/26dc720edab87d5f160d4f459cc77bd49af159ec/NouTV.apk"
+  "versionCode": 72,
+  "versionName": "0.15.1",
+  "notes": "Neu in 0.15.1:\n• Einstellungen: Symbole an den Kategorien (wie auf dem iPad)\n\nAus 0.15.0: Filme auf Deutsch und Türkisch werden zu einer Karte verknüpft, Sprache steht an der Fassung, türkische Filme starten auf Türkisch, alle anderen auf Deutsch",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/7d157924f95499a3c5574c54858c2446d38cc2ec/NouTV.apk"
 }
