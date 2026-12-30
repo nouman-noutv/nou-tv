@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "0.15.2",
-  "notes": "Neu in 0.15.2:\n• Türkise Fokusrahmen werden nirgends mehr abgeschnitten – Elemente wachsen beim Auswählen nur noch so weit, wie Platz ist\n• Schnellerer Start: Playlist wird sparsamer eingelesen, doppelte Filme schneller erkannt\n• „Bei jedem Start aktualisieren“ überspringt den Download, wenn gerade erst (z. B. nachts) aktualisiert wurde\n• Einstellungen → System & Info zeigt, wie lange der letzte Start gedauert hat",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f3eb6706ff831263790c9d79342eb0431ff9d142/NouTV.apk"
+  "versionCode": 74,
+  "versionName": "0.15.3",
+  "notes": "Neu in 0.15.3:\n• Filme & Serien: Vorschau oben wechselt automatisch alle 6 Sekunden durch die Top 10 (mit Überblendung), sobald nichts gedrückt wird\n• Kategorie und Sortierung stehen jetzt untereinander\n• Top 10: Platzzahl bleibt immer sichtbar; von den Auswahl-Knöpfen geht es runter direkt auf Platz 1\n• Fokusrahmen an den Auswahl-Knöpfen (z. B. „Trends der Woche“) nicht mehr abgeschnitten",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/391013d5d92c00ff6604011c8247f2c227a16622/NouTV.apk"
 }
