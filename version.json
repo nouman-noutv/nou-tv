@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "0.14.1",
-  "notes": "Neu in 0.14.1:\n• Doppelte Serien werden zusammengefasst – Fassung wählst du in der Serie, gesehene Folgen zählen für alle Fassungen\n• Fassungswahl: lange Texte brechen um, die Kategorie steht darunter; Knopf heißt jetzt „Fassung“\n• Einstellungen: Fokusrahmen links nicht mehr abgeschnitten, gewählte Kategorie bleibt markiert\n• Einstellungen: runter bleibt in den Kategorien, rechts beginnt immer oben\n• Updates werden alle 2 Stunden gesucht\n\nAus 0.14.0: Einstellungen in Kategorien, doppelte Filme zusammenfassen, Gesehen-Markierung, Live-TV-Startsender, nächtliches Aktualisieren, Leistungsmodus, Sprachsuche, neue Tastenführung",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/c0cbae4268d078a2d79cf8d433f66432a0f7fbb3/NouTV.apk"
+  "versionCode": 70,
+  "versionName": "0.14.2",
+  "notes": "Neu in 0.14.2:\n• Fassungen (4K, Full HD, Sprache) als kleine Auswahl-Knöpfe im Film und in der Serie – die aktive ist markiert\n• Serien: beim Zurückgehen aus den Folgen überlappt nichts mehr mit der Staffel-Leiste\n• Serien: hoch aus den Folgen landet auf der gewählten Staffel\n• Updates werden wieder alle 12 Stunden gesucht\n\nAus 0.14.1: doppelte Serien zusammengefasst, Einstellungen mit besserer Tastenführung",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/7ecedd7f010627c147a3b325a3df11c7cee38e24/NouTV.apk"
 }
