@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "0.15.1",
-  "notes": "Neu in 0.15.1:\n• Einstellungen: Symbole an den Kategorien (wie auf dem iPad)\n\nAus 0.15.0: Filme auf Deutsch und Türkisch werden zu einer Karte verknüpft, Sprache steht an der Fassung, türkische Filme starten auf Türkisch, alle anderen auf Deutsch",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/7d157924f95499a3c5574c54858c2446d38cc2ec/NouTV.apk"
+  "versionCode": 73,
+  "versionName": "0.15.2",
+  "notes": "Neu in 0.15.2:\n• Türkise Fokusrahmen werden nirgends mehr abgeschnitten – Elemente wachsen beim Auswählen nur noch so weit, wie Platz ist\n• Schnellerer Start: Playlist wird sparsamer eingelesen, doppelte Filme schneller erkannt\n• „Bei jedem Start aktualisieren“ überspringt den Download, wenn gerade erst (z. B. nachts) aktualisiert wurde\n• Einstellungen → System & Info zeigt, wie lange der letzte Start gedauert hat",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/f3eb6706ff831263790c9d79342eb0431ff9d142/NouTV.apk"
 }
