@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "0.13.1",
-  "notes": "Abspielfehler werden jetzt erkannt und erklärt (Server sperrt, Verbindungs-Limit, Titel weg, Format) – mit passenden Neuversuchen statt immer gleich. Leiste: nach oben landet man immer auf der aktuellen Seite. Startseite: nur noch „Neues ansehen“, mit Schildern „Neuer Film“, „Neue Serie“ und neu „Neue Folgen“. Datum in der Willkommensbox mit Abstand. Ablaufdatum kommt nur noch vom Anbieter.",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/cbc5da627d6cb37f26e749da4f748d354b51c16c/NouTV.apk"
+  "versionCode": 68,
+  "versionName": "0.14.0",
+  "notes": "Neu in 0.14.0:\n• Einstellungen in Kategorien – links die Bereiche, rechts die Einstellungen\n• Doppelte Filme werden zusammengefasst; die Fassung (4K, Full HD, Sprache) wählst du im Film\n• Gesehen-Markierung auf Filmen und Folgen (in den Einstellungen abschaltbar)\n• Live-TV beim Öffnen: Standard oder zuletzt gesehener Sender\n• Playlists werden nachts gegen 4 Uhr im Hintergrund aktualisiert\n• Leistungsmodus: ältere Fire TVs laufen mit einfachen Effekten flüssiger\n• Sprachsuche in der Suche\n• Überarbeitete Tastenführung: in Reihen kein Springen mehr, hoch/runter landet direkt darüber/darunter",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/51cbabe441d05ea2103ef3571eeff5f804fe2453/NouTV.apk"
 }
