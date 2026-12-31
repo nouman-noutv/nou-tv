@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "0.15.3",
-  "notes": "Neu in 0.15.3:\n• Filme & Serien: Vorschau oben wechselt automatisch alle 6 Sekunden durch die Top 10 (mit Überblendung), sobald nichts gedrückt wird\n• Kategorie und Sortierung stehen jetzt untereinander\n• Top 10: Platzzahl bleibt immer sichtbar; von den Auswahl-Knöpfen geht es runter direkt auf Platz 1\n• Fokusrahmen an den Auswahl-Knöpfen (z. B. „Trends der Woche“) nicht mehr abgeschnitten",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/391013d5d92c00ff6604011c8247f2c227a16622/NouTV.apk"
+  "versionCode": 75,
+  "versionName": "0.15.4",
+  "notes": "Neu in 0.15.4:\n• Filme & Serien: Kategorie und Sortierung sitzen jetzt rechts in der Vorschau, direkt über den Slider-Punkten\n• Top 10: Hinweistext entfernt, Überschrift auf einer Zeile\n• Mehr Platz für das Raster\n\nAus 0.15.3: Vorschau wechselt automatisch durch die Top 10, Platzzahl immer sichtbar, runter geht direkt auf Platz 1",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/08ff961fcf05e5d9631193df644afb355df77940/NouTV.apk"
 }
