@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "0.15.7",
-  "notes": "Neu in 0.15.7:\n• Filme & Serien: Kategorie und Sortierung stehen direkt unter der Vorschau (nicht mehr darin), die Beschreibung hat wieder 3 Zeilen\n• Zurück zum Beenden: Inhalt → Leiste → Start → Beenden-Frage – ohne Umweg über die Startseite",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/be01972f45f134a56b4b5dab2ea83ba3d85d0539/NouTV.apk"
+  "versionCode": 79,
+  "versionName": "0.15.8",
+  "notes": "Neu in 0.15.8:\n• Filme & Serien: Kategorie, Sortierung und „Trends der Woche“ stehen auf einer Höhe unter der Vorschau\n• „Trends der Woche“ blendet aus, sobald man unter die Top 10 scrollt, und wieder ein, wenn sie im Bild sind\n\nAus 0.15.7: Zurück zum Beenden ohne Umweg über die Startseite",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/50a61fbae823c569febccdf689b569615897da63/NouTV.apk"
 }
