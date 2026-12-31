@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "0.15.6",
-  "notes": "Neu in 0.15.6:\n• Filme & Serien: Kategorie und Sortierung nebeneinander unter der Beschreibung in der Vorschau\n• Auswahl-Knöpfe sind genau so breit wie ihr Text\n\nAus 0.15.5: „Runter“ aus der oberen Leiste geht auf jeder Seite auf das Hauptelement (z. B. Suchfeld)",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/2d058b6ee9713390aa8f079d46904fd4ac07af7d/NouTV.apk"
+  "versionCode": 78,
+  "versionName": "0.15.7",
+  "notes": "Neu in 0.15.7:\n• Filme & Serien: Kategorie und Sortierung stehen direkt unter der Vorschau (nicht mehr darin), die Beschreibung hat wieder 3 Zeilen\n• Zurück zum Beenden: Inhalt → Leiste → Start → Beenden-Frage – ohne Umweg über die Startseite",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/be01972f45f134a56b4b5dab2ea83ba3d85d0539/NouTV.apk"
 }
