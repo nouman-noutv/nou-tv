@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "0.15.5",
-  "notes": "Neu in 0.15.5:\n• Tastenführung: „Runter“ aus der oberen Leiste geht auf jeder Seite auf das Hauptelement – Suche direkt ins Suchfeld, Einstellungen auf die gewählte Kategorie, Filme/Serien auf die Kategorie-Auswahl, sonst auf das zuletzt Ausgewählte\n\nAus 0.15.4: Kategorie & Sortierung in der Vorschau über den Slider-Punkten, Top-10-Hinweis entfernt",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/5eb289931d07267b35edf2cd3aec453b5edef26a/NouTV.apk"
+  "versionCode": 77,
+  "versionName": "0.15.6",
+  "notes": "Neu in 0.15.6:\n• Filme & Serien: Kategorie und Sortierung nebeneinander unter der Beschreibung in der Vorschau\n• Auswahl-Knöpfe sind genau so breit wie ihr Text\n\nAus 0.15.5: „Runter“ aus der oberen Leiste geht auf jeder Seite auf das Hauptelement (z. B. Suchfeld)",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/2d058b6ee9713390aa8f079d46904fd4ac07af7d/NouTV.apk"
 }
