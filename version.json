@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "0.15.4",
-  "notes": "Neu in 0.15.4:\n• Filme & Serien: Kategorie und Sortierung sitzen jetzt rechts in der Vorschau, direkt über den Slider-Punkten\n• Top 10: Hinweistext entfernt, Überschrift auf einer Zeile\n• Mehr Platz für das Raster\n\nAus 0.15.3: Vorschau wechselt automatisch durch die Top 10, Platzzahl immer sichtbar, runter geht direkt auf Platz 1",
-  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/08ff961fcf05e5d9631193df644afb355df77940/NouTV.apk"
+  "versionCode": 76,
+  "versionName": "0.15.5",
+  "notes": "Neu in 0.15.5:\n• Tastenführung: „Runter“ aus der oberen Leiste geht auf jeder Seite auf das Hauptelement – Suche direkt ins Suchfeld, Einstellungen auf die gewählte Kategorie, Filme/Serien auf die Kategorie-Auswahl, sonst auf das zuletzt Ausgewählte\n\nAus 0.15.4: Kategorie & Sortierung in der Vorschau über den Slider-Punkten, Top-10-Hinweis entfernt",
+  "apk": "https://raw.githubusercontent.com/nouman-noutv/nou-tv/5eb289931d07267b35edf2cd3aec453b5edef26a/NouTV.apk"
 }
